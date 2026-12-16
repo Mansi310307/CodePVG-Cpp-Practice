@@ -28,6 +28,6 @@ int main()
 /**
 Output:
 Enter the income:
-2 50000 1    0000  100
+500100
 20 percent tax applied
 */
