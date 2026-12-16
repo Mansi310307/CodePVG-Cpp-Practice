@@ -2,7 +2,7 @@
 using namespace std;
 int main()
 {
-    int Income;
+    double Income;
     cout<<"Enter the income:\n";
     cin>>Income;
     
